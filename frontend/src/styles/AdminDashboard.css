@@ -1,0 +1,258 @@
+.admin-container{
+
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 20px;
+
+}
+
+
+.admin-header{
+
+    margin-bottom:40px;
+
+}
+
+
+.admin-header h1{
+
+    font-size:2.2rem;
+    margin-bottom:10px;
+
+}
+
+
+.admin-header p{
+
+    color:#a1a1aa;
+    font-size:1.1rem;
+
+}
+
+
+
+/* STATS */
+
+
+.stats-grid{
+
+    display:grid;
+    grid-template-columns:
+    repeat(4,1fr);
+
+    gap:20px;
+
+}
+
+
+
+.stat-card{
+
+    background:#18181b;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+
+    text-align:center;
+
+    transition:.3s;
+
+}
+
+
+
+.stat-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+
+
+.stat-card h4{
+
+    color:#a1a1aa;
+    margin-bottom:15px;
+
+}
+
+
+
+.stat-card span{
+
+    font-size:2.5rem;
+
+    font-weight:700;
+
+    color:#f97316;
+
+}
+
+
+
+
+/* CONTROLS */
+
+
+.controls{
+
+    margin-top:40px;
+
+    padding:30px;
+
+    background:#18181b;
+
+    border-radius:15px;
+
+}
+
+
+
+.controls h2{
+
+    margin-bottom:25px;
+
+}
+
+
+
+.button-group{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+
+
+.btn{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    background:#f97316;
+
+    color:white;
+
+    font-size:15px;
+
+    transition:.3s;
+
+}
+
+
+
+.btn:hover{
+
+    background:#ea580c;
+
+    transform:translateY(-2px);
+
+}
+
+
+
+
+.loading{
+
+    text-align:center;
+
+    margin:50px;
+
+}
+
+
+
+
+
+/* TABLETS */
+
+@media(max-width:900px){
+
+
+    .stats-grid{
+
+        grid-template-columns:
+        repeat(2,1fr);
+
+    }
+
+
+}
+
+
+
+/* MOBILE */
+
+
+@media(max-width:600px){
+
+
+    .admin-container{
+
+        padding:20px 15px;
+
+    }
+
+
+    .admin-header h1{
+
+        font-size:1.7rem;
+
+    }
+
+
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+
+
+    .stat-card span{
+
+        font-size:2rem;
+
+    }
+
+
+
+    .controls{
+
+        padding:20px;
+
+    }
+
+
+
+    .button-group{
+
+        flex-direction:column;
+
+    }
+
+
+
+    .btn{
+
+        width:100%;
+
+    }
+
+
+}

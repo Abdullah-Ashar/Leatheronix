@@ -1,0 +1,589 @@
+/* =========================
+   NovaCart Theme Variables
+========================= */
+
+:root {
+
+  --bg-primary: #020617;
+  --bg-secondary: #0f172a;
+  --card-bg: rgba(15,23,42,0.75);
+
+  --border: rgba(148,163,184,0.15);
+
+  --text-main: #f8fafc;
+  --text-muted: #cbd5e1;
+
+  --primary: #38bdf8;
+  --secondary: #818cf8;
+
+}
+
+
+
+/* =========================
+        Hero Banner
+========================= */
+
+.hero-banner {
+
+  background:
+  radial-gradient(
+    circle at top right,
+    rgba(56,189,248,0.25),
+    transparent 55%
+  ),
+  linear-gradient(
+    135deg,
+    #0f172a,
+    #020617
+  );
+
+
+  color:white;
+
+  padding:90px 30px;
+
+  text-align:center;
+
+  border-radius:24px;
+
+  margin-bottom:50px;
+
+  border:1px solid var(--border);
+
+  box-shadow:
+  0 20px 60px rgba(0,0,0,0.4);
+
+
+}
+
+
+
+.hero-banner h1 {
+
+  font-size:clamp(2rem,5vw,3.8rem);
+
+  margin-bottom:20px;
+
+  font-weight:800;
+
+}
+
+
+
+.hero-banner p {
+
+  color:var(--text-muted);
+
+  font-size:clamp(1rem,2vw,1.2rem);
+
+}
+
+
+
+
+
+/* =========================
+        Product Grid
+========================= */
+
+
+.product-grid {
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(250px,1fr));
+
+  gap:30px;
+
+}
+
+
+
+
+
+/* =========================
+        Product Card
+========================= */
+
+
+.product-card {
+
+  background:var(--card-bg);
+
+  backdrop-filter:blur(15px);
+
+  border-radius:20px;
+
+  overflow:hidden;
+
+  border:1px solid var(--border);
+
+  transition:.35s ease;
+
+  display:flex;
+
+  flex-direction:column;
+
+
+}
+
+
+
+.product-card:hover {
+
+  transform:translateY(-10px);
+
+  border-color:var(--primary);
+
+  box-shadow:
+  0 20px 40px rgba(56,189,248,.15);
+
+}
+
+
+
+
+
+.product-image {
+
+  width:100%;
+
+  height:250px;
+
+  object-fit:cover;
+
+  transition:.4s ease;
+
+
+}
+
+
+
+.product-card:hover .product-image {
+
+  transform:scale(1.06);
+
+}
+
+
+
+
+
+.product-info {
+
+  padding:22px;
+
+  display:flex;
+
+  flex-direction:column;
+
+  flex:1;
+
+
+}
+
+
+
+.product-info h3 {
+
+  color:white;
+
+  font-size:1.15rem;
+
+  margin-bottom:12px;
+
+
+  overflow:hidden;
+
+  white-space:nowrap;
+
+  text-overflow:ellipsis;
+
+
+}
+
+
+
+
+
+.price {
+
+  color:var(--primary);
+
+  font-size:24px;
+
+  font-weight:800;
+
+}
+
+
+
+
+
+/* =========================
+          Search
+========================= */
+
+
+.search-bar {
+
+
+  width:100%;
+
+  max-width:550px;
+
+  padding:16px 20px;
+
+  background:#0f172a;
+
+  color:white;
+
+  border:
+
+  1px solid var(--border);
+
+
+  border-radius:14px;
+
+  outline:none;
+
+  font-size:16px;
+
+
+}
+
+
+
+.search-bar::placeholder {
+
+  color:#94a3b8;
+
+}
+
+
+
+.search-bar:focus {
+
+  border-color:var(--primary);
+
+  box-shadow:
+
+  0 0 0 4px rgba(56,189,248,.15);
+
+}
+
+
+
+
+
+/* =========================
+        Product Detail
+========================= */
+
+
+.product-detail {
+
+
+  display:grid;
+
+  grid-template-columns:
+
+  repeat(2,1fr);
+
+
+  gap:60px;
+
+
+  background:var(--card-bg);
+
+  backdrop-filter:blur(20px);
+
+  padding:45px;
+
+  border-radius:25px;
+
+  border:1px solid var(--border);
+
+
+}
+
+
+
+
+
+.detail-image {
+
+
+  width:100%;
+
+
+  max-height:600px;
+
+
+  object-fit:contain;
+
+
+  border-radius:20px;
+
+
+}
+
+
+
+
+
+.detail-info {
+
+
+  display:flex;
+
+  flex-direction:column;
+
+  justify-content:center;
+
+
+}
+
+
+
+.detail-info h2 {
+
+
+  color:white;
+
+
+  font-size:clamp(2rem,4vw,3rem);
+
+
+  font-weight:800;
+
+
+}
+
+
+
+
+
+.detail-price {
+
+
+  color:var(--primary);
+
+
+  font-size:clamp(2rem,4vw,2.8rem);
+
+
+  font-weight:900;
+
+
+}
+
+
+
+
+
+.detail-info p {
+
+
+  color:var(--text-muted);
+
+
+  line-height:1.8;
+
+  font-size:1.05rem;
+
+
+}
+
+
+
+
+
+/* =========================
+        Buttons
+========================= */
+
+
+.btn {
+
+
+  background:
+
+  linear-gradient(
+  135deg,
+  #38bdf8,
+  #818cf8
+  );
+
+
+  color:white;
+
+
+  border:none;
+
+
+  border-radius:14px;
+
+
+  padding:16px;
+
+
+  font-weight:700;
+
+
+  cursor:pointer;
+
+
+  transition:.3s;
+
+
+}
+
+
+
+.btn:hover {
+
+
+  transform:translateY(-3px);
+
+
+  box-shadow:
+
+  0 15px 30px rgba(56,189,248,.3);
+
+
+}
+
+
+
+
+
+/* =========================
+        Responsive
+========================= */
+
+
+
+@media(max-width:1000px){
+
+
+.product-detail {
+
+ grid-template-columns:1fr;
+
+ padding:35px;
+
+}
+
+
+}
+
+
+
+
+@media(max-width:768px){
+
+
+
+.hero-banner {
+
+ padding:60px 20px;
+
+}
+
+
+
+.product-grid {
+
+ gap:20px;
+
+}
+
+
+
+.product-detail {
+
+ padding:25px;
+
+}
+
+
+
+.detail-image {
+
+ max-height:400px;
+
+}
+
+
+
+}
+
+
+
+
+@media(max-width:480px){
+
+
+
+.hero-banner {
+
+ border-radius:16px;
+
+}
+
+
+
+.product-card {
+
+ border-radius:16px;
+
+}
+
+
+
+.product-image {
+
+ height:220px;
+
+}
+
+
+
+.product-detail {
+
+ padding:18px;
+
+ gap:30px;
+
+}
+
+
+
+.detail-info h2 {
+
+ font-size:28px;
+
+}
+
+
+
+.detail-price {
+
+ font-size:30px;
+
+}
+
+
+
+.search-bar {
+
+ font-size:15px;
+
+}
+
+
+
+}
